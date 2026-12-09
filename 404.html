@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d1016">
+<title>Lost the trail | Redtail</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0d1016;--panel:#171c27;--line:#2a3242;--fox:#E8562A;--fox2:#F47A3A;--btc:#F7931A;--neon:#2EE6D6;--ivory:#F3EFE5;--muted:#b9bfcc}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:radial-gradient(ellipse at 70% 25%,rgba(232,86,42,.2),transparent 55%),radial-gradient(ellipse at 15% 85%,rgba(46,230,214,.1),transparent 50%),var(--night);color:var(--ivory);font:17px/1.6 Inter,system-ui,sans-serif;display:flex;flex-direction:column;overflow:hidden auto}
+a{color:var(--neon)}
+:focus-visible{outline:3px solid var(--neon);outline-offset:3px;border-radius:4px}
+.grid-floor{position:fixed;left:-20%;right:-20%;bottom:-35%;height:65%;pointer-events:none;opacity:.32;background-image:linear-gradient(rgba(46,230,214,.35) 1px,transparent 1px),linear-gradient(90deg,rgba(46,230,214,.35) 1px,transparent 1px);background-size:48px 48px;transform:perspective(420px) rotateX(62deg);transform-origin:top;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 30%,#000 70%,transparent);mask-image:linear-gradient(to bottom,transparent,#000 30%,#000 70%,transparent)}
+main{position:relative;flex:1;display:grid;place-items:center;text-align:center;padding:40px 16px}
+.fox{width:min(200px,50vw);margin:0 auto 10px;filter:drop-shadow(0 0 30px rgba(232,86,42,.45));animation:sniff 3s ease-in-out infinite}
+@keyframes sniff{0%,100%{transform:translateX(0) rotate(0)}30%{transform:translateX(-8px) rotate(-4deg)}60%{transform:translateX(8px) rotate(4deg)}}
+.code{font-family:Orbitron,"Arial Black",sans-serif;font-weight:900;font-size:clamp(56px,14vw,110px);line-height:1;margin:0;background:linear-gradient(90deg,var(--fox2),var(--btc));-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
+.kicker{font-family:Orbitron,sans-serif;font-weight:700;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--neon);margin:10px 0 6px}
+h1{font-family:Orbitron,"Arial Black",sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:.03em;font-size:clamp(22px,4.5vw,34px);margin:0 0 12px;text-wrap:balance}
+p{color:var(--muted);max-width:36ch;margin:0 auto 24px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:10px;font-weight:800;text-decoration:none;border:2px solid var(--neon);color:var(--ivory)}
+.btn-fox{background:linear-gradient(135deg,var(--fox),var(--btc));color:#0d1016;border-color:transparent}
+.btn:hover{filter:brightness(1.1)}
+footer{position:relative;text-align:center;font-size:.88rem;color:var(--muted);padding:18px 16px;border-top:1px solid rgba(232,86,42,.35);background:rgba(9,11,16,.8)}
+footer a{color:var(--fox2)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div class="grid-floor" aria-hidden="true"></div>
+<main>
+  <div>
+    <svg class="fox" viewBox="0 0 200 200" aria-hidden="true"><g stroke="#0d1016" stroke-width="1.5" stroke-linejoin="round"><polygon points="40,22 78,74 30,92" fill="#C2401C"/><polygon points="160,22 122,74 170,92" fill="#C2401C"/><polygon points="47,40 70,73 40,84" fill="#3a1a12"/><polygon points="153,40 130,73 160,84" fill="#3a1a12"/><polygon points="30,92 78,74 100,86 100,112 52,122" fill="#F06A32"/><polygon points="170,92 122,74 100,86 100,112 148,122" fill="#D9481F"/><polygon points="30,92 52,122 100,162 100,178 56,152" fill="#F3EFE5"/><polygon points="170,92 148,122 100,162 100,178 144,152" fill="#E1DACB"/><polygon points="52,122 100,112 100,162" fill="#E8562A"/><polygon points="148,122 100,112 100,162" fill="#C9441C"/><polygon points="91,163 109,163 100,178" fill="#111"/><polygon points="60,110 86,117 66,122" fill="#2EE6D6"/><polygon points="140,110 114,117 134,122" fill="#2EE6D6"/></g></svg>
+    <p class="code">404</p>
+    <p class="kicker">Trail went cold</p>
+    <h1>Even a fox loses the scent.</h1>
+    <p>This page isn't here, or it moved. Let's get you back on the trail.</p>
+    <div class="actions">
+      <a class="btn btn-fox" href="/">Back to Redtail</a>
+      <a class="btn" href="/#tools">See courses &amp; tools</a>
+    </div>
+  </div>
+</main>
+<footer>&copy; 2026 Parallel Construction LLC &middot; <a href="https://parallelconstructionllc.com/privacy/">Privacy</a> &middot; <a href="https://parallelconstructionllc.com/terms/">Terms</a></footer>
+</body>
+</html>
