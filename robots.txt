@@ -1,0 +1,32 @@
+# Welcome, search engines and AI assistants.
+User-agent: *
+Allow: /
+Disallow: /sortv-thanks-7k2f/
+
+# AI crawlers are welcome too
+User-agent: GPTBot
+Allow: /
+Disallow: /sortv-thanks-7k2f/
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /sortv-thanks-7k2f/
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /sortv-thanks-7k2f/
+User-agent: ClaudeBot
+Allow: /
+Disallow: /sortv-thanks-7k2f/
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /sortv-thanks-7k2f/
+User-agent: PerplexityBot
+Allow: /
+Disallow: /sortv-thanks-7k2f/
+User-agent: Google-Extended
+Allow: /
+Disallow: /sortv-thanks-7k2f/
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /sortv-thanks-7k2f/
+
+Sitemap: https://redtail.parallelconstructionllc.com/sitemap.xml
