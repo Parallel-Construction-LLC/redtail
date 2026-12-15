@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d1016">
+<title>Redtail Field Guide | Nostr, Bitcoin, DAOs and Digital Defense</title>
+<meta name="claude:search" content="The Redtail Field Guide: a long plain-language reference on Nostr, Bitcoin self-custody, Lightning, DAOs and Wyoming DAO LLCs, and digital defense, plus Redtail session prices and FAQs. Dark page with neon accents, like a manual or handbook.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://redtail.parallelconstructionllc.com/field-guide/">
+<meta property="og:image" content="https://redtail.parallelconstructionllc.com/og-redtail.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Redtail: a geometric red fox with glowing eyes. Own your voice. Own your keys.">
+<meta name="description" content="Plain-language guide to Nostr, Bitcoin self-custody, Lightning, DAOs and digital defense, plus Redtail session pricing and FAQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, sharp, protective — a fox that knows the terrain
+   IDEA: the live Redtail site's neon fox world, with clear offers and its own home
+   PICTURE: glowing low-poly fox in a spinning dashed ring over a neon grid floor
+   COLOUR and TYPE: night #0d1016, fox #E8562A, btc #F7931A, neon #2EE6D6, ivory; Orbitron + Inter
+   LAYOUT: slim nav, hero, pillars, offers, tools, steps, why a fox, book + give, fine print */
+:root,:root[data-theme=dark],:root[data-theme=light]{color-scheme:dark;--night:#0d1016;--night2:#141822;--panel:#171c27;--line:#2a3242;--fox:#E8562A;--fox2:#F47A3A;--btc:#F7931A;--neon:#2EE6D6;--ivory:#F3EFE5;--muted:#b9bfcc;--display:"Orbitron","Arial Black",system-ui,sans-serif;--body:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--night);color:var(--ivory);font-family:var(--body);font-size:1.0625rem;line-height:1.65;overflow-x:clip}
+img,svg{max-width:100%;display:block}
+a{color:var(--neon)}a:hover{color:#fff}
+:focus-visible{outline:3px solid var(--neon);outline-offset:3px;border-radius:4px}
+.container{width:min(1120px,100% - 32px);margin-inline:auto}
+h1,h2,h3{margin:0 0 .5em;line-height:1.15;text-wrap:balance}
+h1,h2{font-family:var(--display);font-weight:900;letter-spacing:.03em;text-transform:uppercase}
+h1{font-size:clamp(2rem,7.4vw,3.6rem)}h2{font-size:clamp(1.4rem,4.4vw,2.1rem)}h3{font-size:1.25rem;font-weight:800}
+p{margin:0 0 1em}
+.kicker{font-family:var(--display);font-weight:700;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--neon);margin-bottom:.9rem}
+.center{text-align:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:50px;padding:.75rem 1.6rem;border-radius:10px;font-weight:800;text-decoration:none;border:2px solid var(--fox);font-size:1rem;transition:transform .15s,box-shadow .15s,background .15s}
+.btn-fox{background:linear-gradient(135deg,var(--fox),var(--btc));color:#0d1016;border-color:transparent}
+.btn-fox:hover{color:#0d1016;transform:translateY(-2px);box-shadow:0 10px 30px rgba(247,147,26,.35)}
+.btn-line{background:transparent;color:var(--ivory);border-color:var(--neon)}
+.btn-line:hover{background:rgba(46,230,214,.1);color:#fff}
+section{padding:4.5rem 0}
+.alt{background:var(--night2);border-block:1px solid var(--line)}
+.tag{font-family:var(--display);font-size:.72rem;letter-spacing:.2em;color:var(--neon);text-transform:uppercase}
+.motto{color:var(--btc);font-weight:800;margin-bottom:.8rem}
+.fine{font-size:.88rem;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Redtail Field Guide: Nostr, Bitcoin, DAOs and Digital Defense","url":"https://redtail.parallelconstructionllc.com/field-guide/","author":{"@type":"Organization","name":"Redtail"},"publisher":{"@type":"Organization","name":"Parallel Construction LLC","url":"https://parallelconstructionllc.com/"},"about":["Nostr","Bitcoin self-custody","Lightning Network","DAO","Wyoming DAO LLC","Digital security"]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Nostr?","acceptedAnswer":{"@type":"Answer","text":"Nostr is an open protocol for posting and messaging. No company owns it. Your account is a pair of keys: a public key (npub) that people follow, and a secret key (nsec) that proves posts are yours."}},{"@type":"Question","name":"Is Nostr safe?","acceptedAnswer":{"@type":"Answer","text":"It is as safe as your secret key. Keep your nsec offline, never paste it into a website, and use apps or signers you trust. Anyone with your nsec controls your account."}},{"@type":"Question","name":"What is a zap?","acceptedAnswer":{"@type":"Answer","text":"A zap is a small Bitcoin tip sent over the Lightning Network to a Nostr post or profile. You need a Lightning wallet connected to your profile to send and receive zaps."}},{"@type":"Question","name":"What does self-custody mean?","acceptedAnswer":{"@type":"Answer","text":"Self-custody means you hold the keys to your own Bitcoin instead of leaving it on an exchange. Your seed phrase is the backup. Whoever has it controls the funds."}},{"@type":"Question","name":"What is a DAO?","acceptedAnswer":{"@type":"Answer","text":"A DAO is a group that makes decisions and manages shared funds using rules written into code and member voting. Wyoming lets a DAO organize as a limited liability company, called a DAO LLC."}},{"@type":"Question","name":"Do you give financial or legal advice?","acceptedAnswer":{"@type":"Answer","text":"No. Redtail teaches how things work so you can make your own choices. We never tell you what to buy, sell or hold, and we are not lawyers."}},{"@type":"Question","name":"Do you ever hold my keys or money?","acceptedAnswer":{"@type":"Answer","text":"No. You keep your keys. We will never ask for your seed phrase, nsec or passwords. Anyone who does is a scammer."}},{"@type":"Question","name":"Where are you located?","acceptedAnswer":{"@type":"Answer","text":"Redtail is run by Parallel Construction LLC in North Dakota. Sessions are online, so you can join from anywhere."}}]}]}</script>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:50;background:rgba(13,16,22,.94);border-bottom:1px solid rgba(232,86,42,.45);backdrop-filter:blur(8px)}
+.top .container{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 20px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:900;font-size:1.15rem;letter-spacing:.08em;color:var(--ivory);text-decoration:none}
+.brand b{color:var(--fox)}.brand svg{width:34px;height:34px}
+.top ul{display:flex;flex-wrap:wrap;gap:0 18px;list-style:none;margin:0;padding:0}
+.top ul a{display:inline-flex;align-items:center;min-height:44px;color:var(--ivory);font-weight:700;text-decoration:none;font-size:.95rem}
+.top ul a:hover{color:var(--fox2)}
+</style>
+<header class="top"><div class="container">
+  <a class="brand" href="/"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#foxmark"/></svg><span><b>RED</b>TAIL</span></a>
+  <ul><li><a href="/#pillars">Learn</a></li><li><a href="/#offers">Sessions</a></li><li><a href="/#tools">Tools</a></li><li><a href="/field-guide/">Guide</a></li><li><a href="/#start">Book</a></li></ul>
+</div></header>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="foxmark" stroke="#0d1016" stroke-width="1.5" stroke-linejoin="round"><polygon points="40,22 78,74 30,92" fill="#C2401C"/><polygon points="160,22 122,74 170,92" fill="#C2401C"/><polygon points="47,40 70,73 40,84" fill="#3a1a12"/><polygon points="153,40 130,73 160,84" fill="#3a1a12"/><polygon points="30,92 78,74 100,86 100,112 52,122" fill="#F06A32"/><polygon points="170,92 122,74 100,86 100,112 148,122" fill="#D9481F"/><polygon points="30,92 52,122 100,162 100,178 56,152" fill="#F3EFE5"/><polygon points="170,92 148,122 100,162 100,178 144,152" fill="#E1DACB"/><polygon points="52,122 100,112 100,162" fill="#E8562A"/><polygon points="148,122 100,112 100,162" fill="#C9441C"/><polygon points="91,163 109,163 100,178" fill="#111"/><polygon points="60,110 86,117 66,122" fill="#2EE6D6"/><polygon points="140,110 114,117 134,122" fill="#2EE6D6"/></g></defs></svg>
+
+<style>
+.guide-hero{padding:3.5rem 0 2rem;background:radial-gradient(ellipse at 80% 20%,rgba(46,230,214,.12),transparent 55%),var(--night)}
+.guide-hero h1{font-size:clamp(2rem,6vw,3rem)}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:1rem}.toc a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;color:var(--ivory);text-decoration:none;font-weight:600;font-size:.95rem}.toc a:hover{border-color:var(--neon)}
+.gsec{padding:2.6rem 0;border-top:1px solid var(--line)}
+.gsec h2{margin-bottom:.4rem}.gsec h3{margin:1.4rem 0 .4rem;color:var(--fox2)}
+.gsec p,.gsec li{max-width:72ch}.gsec ul,.gsec ol{padding-left:1.2rem}.gsec li{margin:.35rem 0}
+.warn{border-left:4px solid var(--btc);background:var(--panel);border-radius:8px;padding:12px 16px;max-width:72ch;margin:1rem 0}
+.ptable{width:100%;max-width:760px;border-collapse:collapse;margin-top:1rem}.ptable th,.ptable td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}.ptable td.n{text-align:right;white-space:nowrap;font-weight:800;color:var(--ivory)}
+details.q{border-bottom:1px solid var(--line);max-width:760px}details.q summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font-weight:700}details.q p{margin:0 0 1rem;color:var(--muted)}
+</style>
+<main>
+<section class="guide-hero"><div class="container">
+  <p class="kicker">Redtail · Field Guide</p>
+  <h1>Own your voice. Own your keys.</h1>
+  <p class="lead" style="max-width:60ch">The full Redtail guide, in plain words: Nostr, Bitcoin, DAOs and digital defense. Read what you need and skip the rest.</p>
+  <nav class="toc" aria-label="On this page"><a href="#g-nostr">Nostr</a><a href="#g-bitcoin">Bitcoin</a><a href="#g-daos">Web3 &amp; DAOs</a><a href="#g-defense">Digital defense</a><a href="#g-pricing">Sessions &amp; pricing</a><a href="#g-faq">FAQ</a></nav>
+</div></section>
+
+<section class="gsec" id="g-nostr"><div class="container">
+  <p class="kicker">Start here</p><h2>Nostr</h2>
+  <p>Nostr stands for "Notes and Other Stuff Transmitted by Relays." It is an open protocol for posting, messaging and following people. No company owns it, so no company can delete you from it.</p>
+  <h3>Your keys are your account</h3>
+  <ul><li><b>Public key (npub):</b> your address. Share it so people can find and follow you.</li><li><b>Secret key (nsec):</b> your password and your identity in one. It signs your posts. Never share it.</li><li>Lose your nsec and you lose the account. Leak it and someone else controls it.</li></ul>
+  <h3>Apps and relays</h3>
+  <p>An app (also called a client) is what you see on your phone or computer. Relays are servers that pass notes around. You can use many apps with the same keys, and connect to many relays, so if one goes away your account does not.</p>
+  <h3>Getting verified</h3>
+  <p>A Nostr address (NIP-05) looks like an email, such as name@yourdomain.com. It links your public key to a website you control, so people know the account is really you.</p>
+  <h3>Zaps</h3>
+  <p>Zaps are Bitcoin tips sent over the Lightning Network to a post or profile. Connect a Lightning wallet to your profile to send and receive them.</p>
+  <h3>Get on Nostr in 3 steps</h3>
+  <ol><li><b>Pick an app.</b> It makes your keys for you.</li><li><b>Save your nsec.</b> Write it down and store it offline.</li><li><b>Follow and post.</b> Find people you know, say hello, then add a Lightning wallet for zaps.</li></ol>
+  <div class="warn"><b>Safety:</b> never paste your nsec into a website you don't trust. Use a signer app or browser extension when you can.</div>
+</div></section>
+
+<section class="gsec" id="g-bitcoin"><div class="container">
+  <p class="kicker">Pillar 02</p><h2>Bitcoin</h2>
+  <h3>Self-custody</h3>
+  <p>Self-custody means you hold the keys to your own Bitcoin. Coins left on an exchange are held by the exchange. "Not your keys, not your coins."</p>
+  <h3>Seed phrases</h3>
+  <p>A seed phrase is a list of 12 or 24 words that can rebuild your wallet. Write it on paper or metal, keep it offline, and never type it into a website or share a photo of it.</p>
+  <h3>Hardware wallets</h3>
+  <p>A hardware wallet is a small device that keeps your keys off the internet. It is the common next step once your savings grow.</p>
+  <h3>Lightning</h3>
+  <p>Lightning is a fast payment layer on top of Bitcoin, built for small, quick payments like zaps.</p>
+  <h3>Scams to know</h3>
+  <ul><li>Anyone asking for your seed phrase is a scammer. Every time.</li><li>Wallet drainers: fake sites or links that get you to approve a transaction that empties your wallet.</li><li>Fake support accounts that message you first.</li><li>"Double your Bitcoin" offers and giveaways.</li></ul>
+  <h3>Saving over time</h3>
+  <p>Dollar-cost averaging (DCA) means buying a fixed amount on a schedule instead of all at once. We explain how it works. We never tell you what or when to buy.</p>
+  <div class="warn">For learning only. Not financial advice.</div>
+</div></section>
+
+<section class="gsec" id="g-daos"><div class="container">
+  <p class="kicker">Pillar 03</p><h2>Web3 &amp; DAOs</h2>
+  <h3>What a DAO is</h3>
+  <p>A DAO (decentralized autonomous organization) is a group that makes decisions and manages shared funds using rules written into code. Members vote on proposals, and the results are recorded on a blockchain where anyone can check them.</p>
+  <h3>Wyoming DAO LLCs</h3>
+  <p>Wyoming lets a DAO organize as a limited liability company, called a DAO LLC. That gives the group a legal shape it can use to sign contracts and protect members. We explain how it works in general. Talk to a professional before forming one.</p>
+  <h3>Risks to know first</h3>
+  <ul><li>Code can have bugs, and bugs can lose funds.</li><li>Voting power can end up concentrated in a few hands.</li><li>Rules and taxes around DAOs are still changing.</li></ul>
+  <div class="warn">Education only. Not legal or financial advice.</div>
+</div></section>
+
+<section class="gsec" id="g-defense"><div class="container">
+  <p class="kicker">Pillar 04</p><h2>Digital defense</h2>
+  <ul><li><b>Phishing:</b> check the web address before you log in. When in doubt, type it yourself.</li><li><b>Two-factor (2FA):</b> use an authenticator app or security key instead of text messages when you can.</li><li><b>Passwords:</b> use a password manager and a different password for every account.</li><li><b>Updates:</b> keep your phone, computer and apps updated.</li><li><b>Privacy:</b> share less. Review app permissions and turn off what you don't need.</li></ul>
+  <p>We teach defense only, and hands-on practice happens in legal training labs. We never teach breaking into anything.</p>
+</div></section>
+
+<section class="gsec" id="g-pricing"><div class="container">
+  <p class="kicker">Work with the fox</p><h2>Sessions &amp; pricing</h2>
+  <table class="ptable"><tbody>
+    <tr><th>Discovery call <span style="color:var(--muted);font-weight:400">· 30 min</span><br><small style="color:var(--muted);font-weight:400">Map where you are and your next steps. Non-refundable.</small></th><td class="n">$47</td></tr>
+    <tr><th>Nostr setup <span style="color:var(--muted);font-weight:400">· 60 min</span><br><small style="color:var(--muted);font-weight:400">Keys, app, relays, Lightning wallet and your first zap.</small></th><td class="n">$97</td></tr>
+    <tr><th>Strategy session <span style="color:var(--muted);font-weight:400">· per hour</span><br><small style="color:var(--muted);font-weight:400">DAOs, Web3 or digital defense, for you or your business.</small></th><td class="n">$125</td></tr>
+    <tr><th>Bitcoin self-custody setup <span style="color:var(--muted);font-weight:400">· 2 hrs</span><br><small style="color:var(--muted);font-weight:400">Wallet setup, seed backup and a recovery test. You keep the keys.</small></th><td class="n">$247</td></tr>
+  </tbody></table>
+  <p style="margin-top:1rem">All sessions are online. All sales are final. <a href="https://buy.stripe.com/3cI8wQ7Ud9AA5ot6um8so01">Book a discovery call →</a></p>
+  <p>Also from Redtail: <a href="/sortv/">sortV</a> ($5 Windows app), <a href="/court-craft/">Court Craft</a> ($97 course, pre-order) and <a href="/own-your-installs/">Own Your Installs</a> (free guide).</p>
+</div></section>
+
+<section class="gsec" id="g-faq"><div class="container">
+  <p class="kicker">Questions</p><h2>FAQ</h2>
+  <details class="q"><summary>What is Nostr?</summary><p>Nostr is an open protocol for posting and messaging. No company owns it. Your account is a pair of keys: a public key (npub) that people follow, and a secret key (nsec) that proves posts are yours.</p></details><details class="q"><summary>Is Nostr safe?</summary><p>It is as safe as your secret key. Keep your nsec offline, never paste it into a website, and use apps or signers you trust. Anyone with your nsec controls your account.</p></details><details class="q"><summary>What is a zap?</summary><p>A zap is a small Bitcoin tip sent over the Lightning Network to a Nostr post or profile. You need a Lightning wallet connected to your profile to send and receive zaps.</p></details><details class="q"><summary>What does self-custody mean?</summary><p>Self-custody means you hold the keys to your own Bitcoin instead of leaving it on an exchange. Your seed phrase is the backup. Whoever has it controls the funds.</p></details><details class="q"><summary>What is a DAO?</summary><p>A DAO is a group that makes decisions and manages shared funds using rules written into code and member voting. Wyoming lets a DAO organize as a limited liability company, called a DAO LLC.</p></details><details class="q"><summary>Do you give financial or legal advice?</summary><p>No. Redtail teaches how things work so you can make your own choices. We never tell you what to buy, sell or hold, and we are not lawyers.</p></details><details class="q"><summary>Do you ever hold my keys or money?</summary><p>No. You keep your keys. We will never ask for your seed phrase, nsec or passwords. Anyone who does is a scammer.</p></details><details class="q"><summary>Where are you located?</summary><p>Redtail is run by Parallel Construction LLC in North Dakota. Sessions are online, so you can join from anywhere.</p></details>
+</div></section>
+</main>
+<style>
+.cta-box{max-width:720px;margin:0 auto;text-align:center;border-color:var(--fox);border-radius:18px;padding:2.2rem 1.6rem;box-shadow:0 0 50px rgba(232,86,42,.15)}
+.cta-box .btn{margin-top:.6rem}
+.donate{margin-top:1.4rem;border-color:var(--neon);box-shadow:0 0 40px rgba(46,230,214,.12)}
+footer{background:#090b10;border-top:1px solid rgba(232,86,42,.45);padding:2.2rem 0;text-align:center;color:var(--muted);font-size:.92rem}
+footer ul{list-style:none;margin:0 0 .6rem;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:0 20px}
+footer ul a{display:inline-flex;align-items:center;min-height:44px;color:var(--fox2);font-weight:700}
+footer p{margin:.3rem 0}
+</style>
+<footer><div class="container">
+  <ul><li><a href="https://parallelconstructionllc.com/privacy/">Privacy</a></li><li><a href="https://parallelconstructionllc.com/terms/">Terms</a></li><li><a href="/field-guide/">Field Guide</a></li><li><a href="https://parallelconstructionllc.com">Parallel Construction</a></li></ul>
+  <p>For learning only. Not legal, financial, medical, or mental health advice. All sales are final.</p>
+  <p>© 2026 Parallel Construction LLC · All rights reserved.</p>
+</div></footer>
+</body>
+</html>

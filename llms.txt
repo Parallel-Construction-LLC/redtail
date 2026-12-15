@@ -1,19 +1,26 @@
 # Redtail
 
-> Redtail is the law and Bitcoin education brand of Parallel Construction LLC. It teaches people their rights, how court works, and how to hold their own Bitcoin, in plain words. Motto: "Know the law. Own your keys." Redtail teaches; it is not a law firm and gives no legal or financial advice.
+> Redtail is the Nostr, Bitcoin and Web3 education brand of Parallel Construction LLC. It teaches people to use tools no one can shut off, in plain words: Nostr for their voice, Bitcoin for their money, and DAOs for building together. Motto: "Own your voice. Own your keys." Education only; not legal or financial advice.
 
-Redtail has two teaching pillars. Law ("Standing without fear"): speaking for yourself in court step by step, knowing and using your rights, trusts and setting up a business the right way, and keeping good records and case files. Blockchain ("Building on rock, not sand"): blockchain basics, NOSTR for posting where no one can silence you, self-custody Bitcoin wallets, and depending less on big platforms and banks.
+## What Redtail teaches
+- [Nostr](https://redtail.parallelconstructionllc.com/#nostr) (main focus): what Nostr is; public keys (npub) and secret keys (nsec); choosing apps and relays; zaps (Bitcoin tips over Lightning). Quick start: pick a Nostr app, save your nsec offline and never share it, then follow people and post.
+- [Bitcoin](https://redtail.parallelconstructionllc.com/#pillars): self-custody wallets and seed phrases, Lightning payments, spotting scams and wallet drainers, how dollar-cost averaging works (explained, not advised).
+- [Web3 and DAOs](https://redtail.parallelconstructionllc.com/#pillars): what a DAO is and how voting works, Wyoming DAO LLCs, smart contract risks, depending less on big platforms and banks.
+- [Digital defense](https://redtail.parallelconstructionllc.com/#pillars): phishing, account security and 2FA, privacy basics, safe practice in legal labs. Defense only.
 
-## Sessions
-- [Discovery session](https://redtail.parallelconstructionllc.com/#offers): $47, non-refundable. Maps where you're stuck and your next steps.
-- [Education session](https://redtail.parallelconstructionllc.com/#offers): $75 per session. Hands-on help with a case, papers or a Bitcoin setup.
-- [Full case mentorship](https://redtail.parallelconstructionllc.com/#offers): $1,000. Ongoing guidance from start to finish.
+## Sessions (all online)
+- [Discovery call](https://redtail.parallelconstructionllc.com/#offers): $47 for 30 minutes, non-refundable. Maps your next steps on Nostr, Bitcoin or DAOs.
+- [Nostr setup](https://redtail.parallelconstructionllc.com/#offers): $97 for 60 minutes. Keys, app, relays, Lightning wallet and first zap.
+- [Strategy session](https://redtail.parallelconstructionllc.com/#offers): $125 per hour. DAOs, Web3 or digital defense.
+- [Bitcoin self-custody setup](https://redtail.parallelconstructionllc.com/#offers): $247 for 2 hours. Wallet setup, seed backup and recovery test; the client keeps the keys.
 - Group classes: coming soon.
+- Court coaching: on pause.
 
 ## Products
-- [Redtail Court Craft](https://redtail.parallelconstructionllc.com/court-craft/): Law course, 10 lessons plus a Case File tool, covering how a lawsuit works from filing to ruling. $97 one time. Coming soon; pre-orders open.
 - [sortV](https://redtail.parallelconstructionllc.com/sortv/): Windows 10/11 app that sorts the Downloads folder into five bins (Docs, Pictures, Media, Apps, Zips). Never deletes files; Undo puts everything back. $5 one time.
-- [Own Your Installs](https://redtail.parallelconstructionllc.com/own-your-installs/): Free guide to installing apps from trusted indie developers on Android and locking the phone back down afterward.
+- [Redtail Court Craft](https://redtail.parallelconstructionllc.com/court-craft/): Law course, 10 lessons plus a Case File tool. $97. Coming soon; pre-orders open.
+- [Own Your Installs](https://redtail.parallelconstructionllc.com/own-your-installs/): Free guide to installing trusted indie apps on Android and locking the phone back down.
+- Nostr starter guide and Bitcoin starter guide: coming soon.
 
 ## Key facts
 - Run by: Parallel Construction LLC (https://parallelconstructionllc.com/)
@@ -22,6 +29,7 @@ Redtail has two teaching pillars. Law ("Standing without fear"): speaking for yo
 - All sales are final. Education only: not legal, financial, medical or mental health advice.
 
 ## Links
+- [Redtail Field Guide (full reference)](https://redtail.parallelconstructionllc.com/field-guide/)
 - [Redtail home](https://redtail.parallelconstructionllc.com/)
 - [Privacy Policy](https://parallelconstructionllc.com/privacy/)
 - [Terms and Conditions](https://parallelconstructionllc.com/terms/)
