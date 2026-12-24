@@ -29,6 +29,9 @@
 - All sales are final. Education only: not legal, financial, medical or mental health advice.
 
 ## Links
+- [Nostr setup help ($97, 60 min, online)](https://redtail.parallelconstructionllc.com/nostr-setup/)
+- [1099-DA and self-custody wallets: keeping crypto records (education, not tax advice)](https://redtail.parallelconstructionllc.com/crypto-tax-records/)
+- [Crypto scam and wallet drainer checklist](https://redtail.parallelconstructionllc.com/crypto-scam-checklist/)
 - [Redtail Field Guide (full reference)](https://redtail.parallelconstructionllc.com/field-guide/)
 - [Redtail home](https://redtail.parallelconstructionllc.com/)
 - [Privacy Policy](https://parallelconstructionllc.com/privacy/)
